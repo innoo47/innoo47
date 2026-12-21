@@ -25,12 +25,12 @@
     <td align="center" width="140"><b>Language</b></td>
     <td>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/java-dark.svg"><img src="./assets/stack-v2/java-light.svg" width="44" height="44" alt="Java" title="Java"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/c-dark.svg"><img src="./assets/stack-v2/c-light.svg" width="44" height="44" alt="C" title="C"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/js-dark.svg"><img src="./assets/stack-v2/js-light.svg" width="44" height="44" alt="JavaScript" title="JavaScript"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/dart-dark.svg"><img src="./assets/stack-v2/dart-light.svg" width="44" height="44" alt="Dart" title="Dart"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/swift-dark.svg"><img src="./assets/stack-v2/swift-light.svg" width="44" height="44" alt="Swift" title="Swift"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/ts-dark.svg"><img src="./assets/stack-v2/ts-light.svg" width="44" height="44" alt="TypeScript" title="TypeScript"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/js-dark.svg"><img src="./assets/stack-v2/js-light.svg" width="44" height="44" alt="JavaScript" title="JavaScript"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/py-dark.svg"><img src="./assets/stack-v2/py-light.svg" width="44" height="44" alt="Python" title="Python"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/c-dark.svg"><img src="./assets/stack-v2/c-light.svg" width="44" height="44" alt="C" title="C"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/ts-dark.svg"><img src="./assets/stack-v2/ts-light.svg" width="44" height="44" alt="TypeScript" title="TypeScript"></picture>
     </td>
   </tr>
   <tr>
@@ -82,9 +82,8 @@
     <td align="center" width="140"><b>Tools</b></td>
     <td>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/idea-dark.svg"><img src="./assets/stack-v2/idea-light.svg" width="44" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/androidstudio-dark.svg"><img src="./assets/stack-v2/androidstudio-light.svg" width="44" height="44" alt="Android Studio" title="Android Studio"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/eclipse-dark.svg"><img src="./assets/stack-v2/eclipse-light.svg" width="44" height="44" alt="Eclipse" title="Eclipse"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/vscode-dark.svg"><img src="./assets/stack-v2/vscode-light.svg" width="44" height="44" alt="VS Code" title="VS Code"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/androidstudio-dark.svg"><img src="./assets/stack-v2/androidstudio-light.svg" width="44" height="44" alt="Android Studio" title="Android Studio"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/vim-dark.svg"><img src="./assets/stack-v2/vim-light.svg" width="44" height="44" alt="Vim" title="Vim"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/git-dark.svg"><img src="./assets/stack-v2/git-light.svg" width="44" height="44" alt="Git" title="Git"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/github-dark.svg"><img src="./assets/stack-v2/github-light.svg" width="44" height="44" alt="GitHub" title="GitHub"></picture>
