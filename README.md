@@ -81,9 +81,11 @@
     <td align="center" width="140"><b>Tools</b></td>
     <td>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/claude-dark.svg"><img src="./assets/stack-v2/claude-light.svg" width="44" height="44" alt="Claude" title="Claude"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/claudecode-dark.svg"><img src="./assets/stack-v2/claudecode-light.svg" width="44" height="44" alt="Claude Code" title="Claude Code"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/idea-dark.svg"><img src="./assets/stack-v2/idea-light.svg" width="44" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/vscode-dark.svg"><img src="./assets/stack-v2/vscode-light.svg" width="44" height="44" alt="VS Code" title="VS Code"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/androidstudio-dark.svg"><img src="./assets/stack-v2/androidstudio-light.svg" width="44" height="44" alt="Android Studio" title="Android Studio"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/datagrip-dark.svg"><img src="./assets/stack-v2/datagrip-light.svg" width="44" height="44" alt="DataGrip" title="DataGrip"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/vim-dark.svg"><img src="./assets/stack-v2/vim-light.svg" width="44" height="44" alt="Vim" title="Vim"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/git-dark.svg"><img src="./assets/stack-v2/git-light.svg" width="44" height="44" alt="Git" title="Git"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/github-dark.svg"><img src="./assets/stack-v2/github-light.svg" width="44" height="44" alt="GitHub" title="GitHub"></picture>
