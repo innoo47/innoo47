@@ -1,8 +1,8 @@
 <!-- 다크/라이트 모드에 맞춰 바뀌는 애니메이션 헤더 (assets/ 폴더의 직접 만든 SVG) -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg">
-  <img alt="innoo47 · Backend Developer" src="./assets/header-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-v2-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/header-v2-light.svg">
+  <img alt="innoo47 · Backend Developer" src="./assets/header-v2-dark.svg" width="100%">
 </picture>
 
 <br/>
