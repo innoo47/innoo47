@@ -33,13 +33,7 @@
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring%2Cgradle%2Cmaven&theme=dark">
-        <img src="https://skillicons.dev/icons?i=spring,gradle,maven&theme=light" height="44">
-      </picture>
-      &nbsp;
-      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" height="24">
-      <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" height="24">
-      <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" height="24">
-      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" height="24">
+        <img src="https://skillicons.dev/icons?i=spring,gradle,maven&theme=light" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/springboot-dark.svg"><img src="./assets/icons/springboot-light.svg" height="44" alt="springboot"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/springsecurity-dark.svg"><img src="./assets/icons/springsecurity-light.svg" height="44" alt="springsecurity"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/jpa-dark.svg"><img src="./assets/icons/jpa-light.svg" height="44" alt="jpa"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/jwt-dark.svg"><img src="./assets/icons/jwt-light.svg" height="44" alt="jwt"></picture>
     </td>
   </tr>
   <tr>
@@ -83,9 +77,7 @@
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea%2Ceclipse%2Cvscode%2Cvim%2Cgit%2Cgithub%2Cpostman%2Cnotion%2Cfigma&theme=dark">
-        <img src="https://skillicons.dev/icons?i=idea,eclipse,vscode,vim,git,github,postman,notion,figma&theme=light" height="44">
-      </picture>
-      &nbsp;<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" height="24">
+        <img src="https://skillicons.dev/icons?i=idea,eclipse,vscode,vim,git,github,postman,notion,figma&theme=light" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/claude-dark.svg"><img src="./assets/icons/claude-light.svg" height="44" alt="claude"></picture>
     </td>
   </tr>
   <tr>
