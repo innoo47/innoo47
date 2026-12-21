@@ -20,40 +20,79 @@
 
 <table>
   <tr>
+    <td align="center" width="140"><b>Language</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,c,dart,swift,ts,js,py&theme=dark">
+        <img src="https://skillicons.dev/icons?i=java,c,dart,swift,ts,js,py&theme=light" height="44">
+      </picture>
+    </td>
+  </tr>
+  <tr>
     <td align="center" width="140"><b>Backend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,gradle&theme=dark">
-        <img src="https://skillicons.dev/icons?i=java,spring,gradle&theme=light" height="44">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,gradle,maven&theme=dark">
+        <img src="https://skillicons.dev/icons?i=spring,gradle,maven&theme=light" height="44">
       </picture>
-      &nbsp;<img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" height="24">
+      &nbsp;
+      <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" height="24">
+      <img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" height="24">
+      <img src="https://img.shields.io/badge/JPA-59666C?style=flat-square&logo=hibernate&logoColor=white" height="24">
       <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" height="24">
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Database</b></td>
+    <td align="center" width="140"><b>Database</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,sqlite,firebase&theme=dark">
-        <img src="https://skillicons.dev/icons?i=mysql,sqlite,firebase&theme=light" height="44">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,sqlite,redis,firebase&theme=dark">
+        <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,firebase&theme=light" height="44">
       </picture>
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Frontend<br/>& Mobile</b></td>
+    <td align="center" width="140"><b>DevOps<br/>& Infra</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,flutter,dart,androidstudio,swift&theme=dark">
-        <img src="https://skillicons.dev/icons?i=react,ts,flutter,dart,androidstudio,swift&theme=light" height="44">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,aws,githubactions,nginx,linux,ubuntu&theme=dark">
+        <img src="https://skillicons.dev/icons?i=docker,aws,githubactions,nginx,linux,ubuntu&theme=light" height="44">
       </picture>
     </td>
   </tr>
   <tr>
-    <td align="center"><b>Tools</b></td>
+    <td align="center" width="140"><b>Frontend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea,vscode,git,github,linux,postman,notion,figma&theme=dark">
-        <img src="https://skillicons.dev/icons?i=idea,vscode,git,github,linux,postman,notion,figma&theme=light" height="44">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,html,css&theme=dark">
+        <img src="https://skillicons.dev/icons?i=react,html,css&theme=light" height="44">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><b>Mobile</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,androidstudio,apple&theme=dark">
+        <img src="https://skillicons.dev/icons?i=flutter,androidstudio,apple&theme=light" height="44">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><b>Tools</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea,eclipse,vscode,vim,git,github,postman,notion,figma&theme=dark">
+        <img src="https://skillicons.dev/icons?i=idea,eclipse,vscode,vim,git,github,postman,notion,figma&theme=light" height="44">
+      </picture>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="140"><b>Hardware</b></td>
+    <td>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark">
+        <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=light" height="44">
       </picture>
     </td>
   </tr>
