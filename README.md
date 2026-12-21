@@ -63,23 +63,17 @@
 
 ### 📂 Projects
 
-<p>
+<p align="center">
   <a href="https://github.com/likelion-backendschool-11st/basic-project-3team">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card-devin-dark.svg">
       <img alt="Dev in" src="./assets/card-devin-light.svg" width="49%">
     </picture>
   </a>
-  <a href="https://github.com/likelion-boot-camp-28th/side-project01-team03">
+  <a href="https://github.com/MyOwnPharmarcist/MyOwnPharmarcist_AndroidApp">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-library-dark.svg">
-      <img alt="도서 대출 프로그램" src="./assets/card-library-light.svg" width="49%">
-    </picture>
-  </a>
-  <a href="https://github.com/innoo47/chrome-eco-off">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-ecooff-dark.svg">
-      <img alt="chrome-eco-off" src="./assets/card-ecooff-light.svg" width="49%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-pharmacist-dark.svg">
+      <img alt="나만의 약사" src="./assets/card-pharmacist-light.svg" width="49%">
     </picture>
   </a>
   <a href="https://github.com/innoo47/end_of_a_day">
@@ -89,14 +83,6 @@
     </picture>
   </a>
 </p>
-
-<details>
-<summary>📱 그 외 프로젝트</summary>
-<br/>
-
-- [**나만의 약사**](https://github.com/MyOwnPharmarcist/MyOwnPharmarcist_AndroidApp) — 안드로이드 약 정보 앱 · Java, Android
-
-</details>
 
 <br/>
 
