@@ -18,75 +18,89 @@
 
 ### 🛠 Tech Stack
 
+<sub>아이콘에 마우스를 올리면 이름이 보여요</sub>
+
 <table>
   <tr>
     <td align="center" width="140"><b>Language</b></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cc%2Cdart%2Cswift%2Cts%2Cjs%2Cpy&theme=dark">
-        <img src="https://skillicons.dev/icons?i=java,c,dart,swift,ts,js,py&theme=light" height="44">
-      </picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark"><img src="https://skillicons.dev/icons?i=java&theme=light" width="44" height="44" alt="Java" title="Java"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c&theme=dark"><img src="https://skillicons.dev/icons?i=c&theme=light" width="44" height="44" alt="C" title="C"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=dart&theme=dark"><img src="https://skillicons.dev/icons?i=dart&theme=light" width="44" height="44" alt="Dart" title="Dart"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=swift&theme=dark"><img src="https://skillicons.dev/icons?i=swift&theme=light" width="44" height="44" alt="Swift" title="Swift"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark"><img src="https://skillicons.dev/icons?i=ts&theme=light" width="44" height="44" alt="TypeScript" title="TypeScript"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&theme=dark"><img src="https://skillicons.dev/icons?i=js&theme=light" width="44" height="44" alt="JavaScript" title="JavaScript"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py&theme=dark"><img src="https://skillicons.dev/icons?i=py&theme=light" width="44" height="44" alt="Python" title="Python"></picture>
     </td>
   </tr>
   <tr>
     <td align="center" width="140"><b>Backend</b></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring%2Cgradle%2Cmaven&theme=dark">
-        <img src="https://skillicons.dev/icons?i=spring,gradle,maven&theme=light" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/springboot-dark.svg"><img src="./assets/icons/springboot-light.svg" height="44" alt="springboot"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/springsecurity-dark.svg"><img src="./assets/icons/springsecurity-light.svg" height="44" alt="springsecurity"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/jpa-dark.svg"><img src="./assets/icons/jpa-light.svg" height="44" alt="jpa"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/jwt-dark.svg"><img src="./assets/icons/jwt-light.svg" height="44" alt="jwt"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring&theme=dark"><img src="https://skillicons.dev/icons?i=spring&theme=light" width="44" height="44" alt="Spring" title="Spring"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/springboot-dark.svg"><img src="./assets/stack/springboot-light.svg" width="44" height="44" alt="Spring Boot" title="Spring Boot"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/springsecurity-dark.svg"><img src="./assets/stack/springsecurity-light.svg" width="44" height="44" alt="Spring Security" title="Spring Security"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/jpa-dark.svg"><img src="./assets/stack/jpa-light.svg" width="44" height="44" alt="JPA (Hibernate)" title="JPA (Hibernate)"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/jwt-dark.svg"><img src="./assets/stack/jwt-light.svg" width="44" height="44" alt="JWT" title="JWT"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gradle&theme=dark"><img src="https://skillicons.dev/icons?i=gradle&theme=light" width="44" height="44" alt="Gradle" title="Gradle"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=maven&theme=dark"><img src="https://skillicons.dev/icons?i=maven&theme=light" width="44" height="44" alt="Maven" title="Maven"></picture>
     </td>
   </tr>
   <tr>
     <td align="center" width="140"><b>Database</b></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Csqlite%2Credis%2Cfirebase&theme=dark">
-        <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,firebase&theme=light" height="44">
-      </picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&theme=dark"><img src="https://skillicons.dev/icons?i=mysql&theme=light" width="44" height="44" alt="MySQL" title="MySQL"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sqlite&theme=dark"><img src="https://skillicons.dev/icons?i=sqlite&theme=light" width="44" height="44" alt="SQLite" title="SQLite"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=redis&theme=dark"><img src="https://skillicons.dev/icons?i=redis&theme=light" width="44" height="44" alt="Redis" title="Redis"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=firebase&theme=dark"><img src="https://skillicons.dev/icons?i=firebase&theme=light" width="44" height="44" alt="Firebase" title="Firebase"></picture>
     </td>
   </tr>
   <tr>
     <td align="center" width="140"><b>DevOps<br/>& Infra</b></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Caws%2Cgithubactions%2Cnginx%2Clinux%2Cubuntu&theme=dark">
-        <img src="https://skillicons.dev/icons?i=docker,aws,githubactions,nginx,linux,ubuntu&theme=light" height="44">
-      </picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&theme=dark"><img src="https://skillicons.dev/icons?i=docker&theme=light" width="44" height="44" alt="Docker" title="Docker"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark"><img src="https://skillicons.dev/icons?i=aws&theme=light" width="44" height="44" alt="AWS" title="AWS"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions&theme=dark"><img src="https://skillicons.dev/icons?i=githubactions&theme=light" width="44" height="44" alt="GitHub Actions" title="GitHub Actions"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nginx&theme=dark"><img src="https://skillicons.dev/icons?i=nginx&theme=light" width="44" height="44" alt="Nginx" title="Nginx"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux&theme=dark"><img src="https://skillicons.dev/icons?i=linux&theme=light" width="44" height="44" alt="Linux" title="Linux"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ubuntu&theme=dark"><img src="https://skillicons.dev/icons?i=ubuntu&theme=light" width="44" height="44" alt="Ubuntu" title="Ubuntu"></picture>
     </td>
   </tr>
   <tr>
     <td align="center" width="140"><b>Frontend</b></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Chtml%2Ccss&theme=dark">
-        <img src="https://skillicons.dev/icons?i=react,html,css&theme=light" height="44">
-      </picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark"><img src="https://skillicons.dev/icons?i=react&theme=light" width="44" height="44" alt="React" title="React"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html&theme=dark"><img src="https://skillicons.dev/icons?i=html&theme=light" width="44" height="44" alt="HTML" title="HTML"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=css&theme=dark"><img src="https://skillicons.dev/icons?i=css&theme=light" width="44" height="44" alt="CSS" title="CSS"></picture>
     </td>
   </tr>
   <tr>
     <td align="center" width="140"><b>Mobile</b></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Candroidstudio%2Capple&theme=dark">
-        <img src="https://skillicons.dev/icons?i=flutter,androidstudio,apple&theme=light" height="44">
-      </picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter&theme=dark"><img src="https://skillicons.dev/icons?i=flutter&theme=light" width="44" height="44" alt="Flutter" title="Flutter"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio&theme=dark"><img src="https://skillicons.dev/icons?i=androidstudio&theme=light" width="44" height="44" alt="Android Studio" title="Android Studio"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=apple&theme=dark"><img src="https://skillicons.dev/icons?i=apple&theme=light" width="44" height="44" alt="Apple (iOS)" title="Apple (iOS)"></picture>
     </td>
   </tr>
   <tr>
     <td align="center" width="140"><b>Tools</b></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea%2Ceclipse%2Cvscode%2Cvim%2Cgit%2Cgithub%2Cpostman%2Cnotion%2Cfigma&theme=dark">
-        <img src="https://skillicons.dev/icons?i=idea,eclipse,vscode,vim,git,github,postman,notion,figma&theme=light" height="44"></picture><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/claude-dark.svg"><img src="./assets/icons/claude-light.svg" height="44" alt="claude"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea&theme=dark"><img src="https://skillicons.dev/icons?i=idea&theme=light" width="44" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=eclipse&theme=dark"><img src="https://skillicons.dev/icons?i=eclipse&theme=light" width="44" height="44" alt="Eclipse" title="Eclipse"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark"><img src="https://skillicons.dev/icons?i=vscode&theme=light" width="44" height="44" alt="VS Code" title="VS Code"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vim&theme=dark"><img src="https://skillicons.dev/icons?i=vim&theme=light" width="44" height="44" alt="Vim" title="Vim"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark"><img src="https://skillicons.dev/icons?i=git&theme=light" width="44" height="44" alt="Git" title="Git"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark"><img src="https://skillicons.dev/icons?i=github&theme=light" width="44" height="44" alt="GitHub" title="GitHub"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postman&theme=dark"><img src="https://skillicons.dev/icons?i=postman&theme=light" width="44" height="44" alt="Postman" title="Postman"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=notion&theme=dark"><img src="https://skillicons.dev/icons?i=notion&theme=light" width="44" height="44" alt="Notion" title="Notion"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&theme=dark"><img src="https://skillicons.dev/icons?i=figma&theme=light" width="44" height="44" alt="Figma" title="Figma"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/claude-dark.svg"><img src="./assets/stack/claude-light.svg" width="44" height="44" alt="Claude" title="Claude"></picture>
     </td>
   </tr>
   <tr>
     <td align="center" width="140"><b>Hardware</b></td>
     <td>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino%2Craspberrypi&theme=dark">
-        <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=light" height="44">
-      </picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino&theme=dark"><img src="https://skillicons.dev/icons?i=arduino&theme=light" width="44" height="44" alt="Arduino" title="Arduino"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=raspberrypi&theme=dark"><img src="https://skillicons.dev/icons?i=raspberrypi&theme=light" width="44" height="44" alt="Raspberry Pi" title="Raspberry Pi"></picture>
     </td>
   </tr>
 </table>
@@ -98,8 +112,8 @@
 <p align="center">
   <a href="https://github.com/likelion-backendschool-11st/basic-project-3team">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-devin-dark.svg">
-      <img alt="Dev in" src="./assets/card-devin-light.svg" width="49%">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-devin-v2-dark.svg">
+      <img alt="Dev in" src="./assets/card-devin-v2-light.svg" width="49%">
     </picture>
   </a>
   <a href="https://github.com/MyOwnPharmarcist/MyOwnPharmarcist_AndroidApp">
