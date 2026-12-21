@@ -42,7 +42,6 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/jpa-dark.svg"><img src="./assets/stack-v2/jpa-light.svg" width="44" height="44" alt="JPA (Hibernate)" title="JPA (Hibernate)"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/jwt-dark.svg"><img src="./assets/stack-v2/jwt-light.svg" width="44" height="44" alt="JWT" title="JWT"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/gradle-dark.svg"><img src="./assets/stack-v2/gradle-light.svg" width="44" height="44" alt="Gradle" title="Gradle"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/maven-dark.svg"><img src="./assets/stack-v2/maven-light.svg" width="44" height="44" alt="Maven" title="Maven"></picture>
     </td>
   </tr>
   <tr>
@@ -81,6 +80,7 @@
   <tr>
     <td align="center" width="140"><b>Tools</b></td>
     <td>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/claude-dark.svg"><img src="./assets/stack-v2/claude-light.svg" width="44" height="44" alt="Claude" title="Claude"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/idea-dark.svg"><img src="./assets/stack-v2/idea-light.svg" width="44" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/vscode-dark.svg"><img src="./assets/stack-v2/vscode-light.svg" width="44" height="44" alt="VS Code" title="VS Code"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/androidstudio-dark.svg"><img src="./assets/stack-v2/androidstudio-light.svg" width="44" height="44" alt="Android Studio" title="Android Studio"></picture>
@@ -90,7 +90,6 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/postman-dark.svg"><img src="./assets/stack-v2/postman-light.svg" width="44" height="44" alt="Postman" title="Postman"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/notion-dark.svg"><img src="./assets/stack-v2/notion-light.svg" width="44" height="44" alt="Notion" title="Notion"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/figma-dark.svg"><img src="./assets/stack-v2/figma-light.svg" width="44" height="44" alt="Figma" title="Figma"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/claude-dark.svg"><img src="./assets/stack-v2/claude-light.svg" width="44" height="44" alt="Claude" title="Claude"></picture>
     </td>
   </tr>
   <tr>
