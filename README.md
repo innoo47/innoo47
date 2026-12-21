@@ -23,7 +23,7 @@
     <td align="center" width="140"><b>Language</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,c,dart,swift,ts,js,py&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cc%2Cdart%2Cswift%2Cts%2Cjs%2Cpy&theme=dark">
         <img src="https://skillicons.dev/icons?i=java,c,dart,swift,ts,js,py&theme=light" height="44">
       </picture>
     </td>
@@ -32,7 +32,7 @@
     <td align="center" width="140"><b>Backend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,gradle,maven&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring%2Cgradle%2Cmaven&theme=dark">
         <img src="https://skillicons.dev/icons?i=spring,gradle,maven&theme=light" height="44">
       </picture>
       &nbsp;
@@ -46,7 +46,7 @@
     <td align="center" width="140"><b>Database</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,sqlite,redis,firebase&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Csqlite%2Credis%2Cfirebase&theme=dark">
         <img src="https://skillicons.dev/icons?i=mysql,sqlite,redis,firebase&theme=light" height="44">
       </picture>
     </td>
@@ -55,7 +55,7 @@
     <td align="center" width="140"><b>DevOps<br/>& Infra</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker,aws,githubactions,nginx,linux,ubuntu&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker%2Caws%2Cgithubactions%2Cnginx%2Clinux%2Cubuntu&theme=dark">
         <img src="https://skillicons.dev/icons?i=docker,aws,githubactions,nginx,linux,ubuntu&theme=light" height="44">
       </picture>
     </td>
@@ -64,7 +64,7 @@
     <td align="center" width="140"><b>Frontend</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,html,css&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Chtml%2Ccss&theme=dark">
         <img src="https://skillicons.dev/icons?i=react,html,css&theme=light" height="44">
       </picture>
     </td>
@@ -73,7 +73,7 @@
     <td align="center" width="140"><b>Mobile</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,androidstudio,apple&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter%2Candroidstudio%2Capple&theme=dark">
         <img src="https://skillicons.dev/icons?i=flutter,androidstudio,apple&theme=light" height="44">
       </picture>
     </td>
@@ -82,16 +82,17 @@
     <td align="center" width="140"><b>Tools</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea,eclipse,vscode,vim,git,github,postman,notion,figma&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea%2Ceclipse%2Cvscode%2Cvim%2Cgit%2Cgithub%2Cpostman%2Cnotion%2Cfigma&theme=dark">
         <img src="https://skillicons.dev/icons?i=idea,eclipse,vscode,vim,git,github,postman,notion,figma&theme=light" height="44">
       </picture>
+      &nbsp;<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" height="24">
     </td>
   </tr>
   <tr>
     <td align="center" width="140"><b>Hardware</b></td>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=dark">
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=arduino%2Craspberrypi&theme=dark">
         <img src="https://skillicons.dev/icons?i=arduino,raspberrypi&theme=light" height="44">
       </picture>
     </td>
