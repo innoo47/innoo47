@@ -77,14 +77,15 @@
     <td align="center" width="140"><b>Mobile</b></td>
     <td>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter&theme=dark"><img src="https://skillicons.dev/icons?i=flutter&theme=light" width="44" height="44" alt="Flutter" title="Flutter"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio&theme=dark"><img src="https://skillicons.dev/icons?i=androidstudio&theme=light" width="44" height="44" alt="Android Studio" title="Android Studio"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=apple&theme=dark"><img src="https://skillicons.dev/icons?i=apple&theme=light" width="44" height="44" alt="Apple (iOS)" title="Apple (iOS)"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/android-dark.svg"><img src="./assets/stack/android-light.svg" width="44" height="44" alt="Android" title="Android"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack/ios-dark.svg"><img src="./assets/stack/ios-light.svg" width="44" height="44" alt="iOS" title="iOS"></picture>
     </td>
   </tr>
   <tr>
     <td align="center" width="140"><b>Tools</b></td>
     <td>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea&theme=dark"><img src="https://skillicons.dev/icons?i=idea&theme=light" width="44" height="44" alt="IntelliJ IDEA" title="IntelliJ IDEA"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio&theme=dark"><img src="https://skillicons.dev/icons?i=androidstudio&theme=light" width="44" height="44" alt="Android Studio" title="Android Studio"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=eclipse&theme=dark"><img src="https://skillicons.dev/icons?i=eclipse&theme=light" width="44" height="44" alt="Eclipse" title="Eclipse"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark"><img src="https://skillicons.dev/icons?i=vscode&theme=light" width="44" height="44" alt="VS Code" title="VS Code"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vim&theme=dark"><img src="https://skillicons.dev/icons?i=vim&theme=light" width="44" height="44" alt="Vim" title="Vim"></picture>
