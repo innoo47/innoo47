@@ -40,6 +40,7 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/springboot-dark.svg"><img src="./assets/stack-v2/springboot-light.svg" width="44" height="44" alt="Spring Boot" title="Spring Boot"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/springsecurity-dark.svg"><img src="./assets/stack-v2/springsecurity-light.svg" width="44" height="44" alt="Spring Security" title="Spring Security"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/jpa-dark.svg"><img src="./assets/stack-v2/jpa-light.svg" width="44" height="44" alt="JPA (Hibernate)" title="JPA (Hibernate)"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/nodejs-dark.svg"><img src="./assets/stack-v2/nodejs-light.svg" width="44" height="44" alt="Node.js" title="Node.js"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/jwt-dark.svg"><img src="./assets/stack-v2/jwt-light.svg" width="44" height="44" alt="JWT" title="JWT"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/gradle-dark.svg"><img src="./assets/stack-v2/gradle-light.svg" width="44" height="44" alt="Gradle" title="Gradle"></picture>
     </td>
