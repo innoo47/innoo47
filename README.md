@@ -38,6 +38,7 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/jpa-dark.svg"><img src="./assets/stack-v2/jpa-light.svg" width="44" height="44" alt="JPA (Hibernate)" title="JPA (Hibernate)"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/nodejs-dark.svg"><img src="./assets/stack-v2/nodejs-light.svg" width="44" height="44" alt="Node.js" title="Node.js"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/jwt-dark.svg"><img src="./assets/stack-v2/jwt-light.svg" width="44" height="44" alt="JWT" title="JWT"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/gradle-dark.svg"><img src="./assets/stack-v2/gradle-light.svg" width="44" height="44" alt="Gradle" title="Gradle"></picture>
     </td>
   </tr>
   <tr>
@@ -61,6 +62,7 @@
     <td align="center" width="140"><b>Frontend</b></td>
     <td>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/react-dark.svg"><img src="./assets/stack-v2/react-light.svg" width="44" height="44" alt="React" title="React"></picture>
+      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/vite-dark.svg"><img src="./assets/stack-v2/vite-light.svg" width="44" height="44" alt="Vite" title="Vite"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/html-dark.svg"><img src="./assets/stack-v2/html-light.svg" width="44" height="44" alt="HTML" title="HTML"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/css-dark.svg"><img src="./assets/stack-v2/css-light.svg" width="44" height="44" alt="CSS" title="CSS"></picture>
     </td>
