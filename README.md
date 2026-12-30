@@ -27,7 +27,6 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/java-dark.svg"><img src="./assets/stack-v2/java-light.svg" width="44" height="44" alt="Java" title="Java"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/js-dark.svg"><img src="./assets/stack-v2/js-light.svg" width="44" height="44" alt="JavaScript" title="JavaScript"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/dart-dark.svg"><img src="./assets/stack-v2/dart-light.svg" width="44" height="44" alt="Dart" title="Dart"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/ts-dark.svg"><img src="./assets/stack-v2/ts-light.svg" width="44" height="44" alt="TypeScript" title="TypeScript"></picture>
     </td>
   </tr>
   <tr>
@@ -97,7 +96,6 @@
     <td align="center" width="140"><b>Hardware</b></td>
     <td>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/arduino-dark.svg"><img src="./assets/stack-v2/arduino-light.svg" width="44" height="44" alt="Arduino" title="Arduino"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/raspberrypi-dark.svg"><img src="./assets/stack-v2/raspberrypi-light.svg" width="44" height="44" alt="Raspberry Pi" title="Raspberry Pi"></picture>
     </td>
   </tr>
 </table>
