@@ -38,7 +38,6 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/jpa-dark.svg"><img src="./assets/stack-v2/jpa-light.svg" width="44" height="44" alt="JPA (Hibernate)" title="JPA (Hibernate)"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/nodejs-dark.svg"><img src="./assets/stack-v2/nodejs-light.svg" width="44" height="44" alt="Node.js" title="Node.js"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/jwt-dark.svg"><img src="./assets/stack-v2/jwt-light.svg" width="44" height="44" alt="JWT" title="JWT"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/gradle-dark.svg"><img src="./assets/stack-v2/gradle-light.svg" width="44" height="44" alt="Gradle" title="Gradle"></picture>
     </td>
   </tr>
   <tr>
@@ -62,7 +61,6 @@
     <td align="center" width="140"><b>Frontend</b></td>
     <td>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/react-dark.svg"><img src="./assets/stack-v2/react-light.svg" width="44" height="44" alt="React" title="React"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/vite-dark.svg"><img src="./assets/stack-v2/vite-light.svg" width="44" height="44" alt="Vite" title="Vite"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/html-dark.svg"><img src="./assets/stack-v2/html-light.svg" width="44" height="44" alt="HTML" title="HTML"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/css-dark.svg"><img src="./assets/stack-v2/css-light.svg" width="44" height="44" alt="CSS" title="CSS"></picture>
     </td>
@@ -84,12 +82,8 @@
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/vscode-dark.svg"><img src="./assets/stack-v2/vscode-light.svg" width="44" height="44" alt="VS Code" title="VS Code"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/androidstudio-dark.svg"><img src="./assets/stack-v2/androidstudio-light.svg" width="44" height="44" alt="Android Studio" title="Android Studio"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/datagrip-dark.svg"><img src="./assets/stack-v2/datagrip-light.svg" width="44" height="44" alt="DataGrip" title="DataGrip"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/vim-dark.svg"><img src="./assets/stack-v2/vim-light.svg" width="44" height="44" alt="Vim" title="Vim"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/git-dark.svg"><img src="./assets/stack-v2/git-light.svg" width="44" height="44" alt="Git" title="Git"></picture>
       <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/github-dark.svg"><img src="./assets/stack-v2/github-light.svg" width="44" height="44" alt="GitHub" title="GitHub"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/postman-dark.svg"><img src="./assets/stack-v2/postman-light.svg" width="44" height="44" alt="Postman" title="Postman"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/notion-dark.svg"><img src="./assets/stack-v2/notion-light.svg" width="44" height="44" alt="Notion" title="Notion"></picture>
-      <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stack-v2/figma-dark.svg"><img src="./assets/stack-v2/figma-light.svg" width="44" height="44" alt="Figma" title="Figma"></picture>
     </td>
   </tr>
   <tr>
