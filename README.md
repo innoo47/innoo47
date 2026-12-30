@@ -105,7 +105,7 @@
       <img alt="Dev in" src="./assets/card-devin-v2-light.svg" width="49%">
     </picture>
   </a>
-  <a href="https://github.com/MyOwnPharmarcist/MyOwnPharmarcist_AndroidApp">
+  <a href="https://github.com/MyOwnPharmarcist">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/card-pharmacist-dark.svg">
       <img alt="나만의 약사" src="./assets/card-pharmacist-light.svg" width="49%">
